@@ -1,0 +1,49 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: 'Cormorant Garamond', serif;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+#root {
+  width: 100%;
+  max-width: 430px;
+  margin: 0 auto;
+  overflow-x: hidden;
+}
+
+@media (min-width: 1024px) {
+  #root {
+    max-width: 100%;
+  }
+}
+
+.hero-height {
+  height: clamp(500px, 85vh, 100vh);
+}
+
+@media (min-width: 1024px) {
+  .hero-height {
+    height: clamp(480px, 58vh, 700px);
+  }
+}
+
+.active-scale {
+  transition: transform 0.15s ease;
+}
+.active-scale:active {
+  transform: scale(0.97);
+}
